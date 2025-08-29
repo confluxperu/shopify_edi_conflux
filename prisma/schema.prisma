@@ -1,0 +1,66 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Note that some adapters may set a maximum length for the String type by default, please ensure your strings are long
+// enough when changing adapters.
+// See https://www.prisma.io/docs/orm/reference/prisma-schema-reference#string for more information
+datasource db {
+  provider = "sqlite"
+  url      = "file:dev.sqlite"
+}
+
+model Session {
+  id            String    @id
+  shop          String
+  state         String
+  isOnline      Boolean   @default(false)
+  scope         String?
+  expires       DateTime?
+  accessToken   String
+  userId        BigInt?
+  firstName     String?
+  lastName      String?
+  email         String?
+  accountOwner  Boolean   @default(false)
+  locale        String?
+  collaborator  Boolean?  @default(false)
+  emailVerified Boolean?  @default(false)
+}
+
+model ApiToken {
+  id            Int      @id @default(autoincrement())
+  shop          String   @unique
+  apiName       String   // Nombre de la API
+  clientId      String?
+  secretKey     String?
+  webhookType   String?  // "orders/create" o "orders/paid"
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model ProcessedWebhook {
+  id         String   @id                // aquí guardas el x-shopify-webhook-id
+  shop       String
+  topic      String
+  createdAt  DateTime @default(now())
+}
+
+model ProcessedOrder {
+  orderId    BigInt   @id                // Shopify order_id
+  shop       String
+  invoiceId  String?                      // ID de la factura creada en Conflux (trazabilidad)
+  createdAt  DateTime @default(now())
+}
+
+model BillingConfig {
+  id             Int      @id @default(autoincrement())
+  shop           String   @unique
+  receiptSeries  String   @default("B001") // For Receipt
+  invoiceSeries  String   @default("F001") // For Bill
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}

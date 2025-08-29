@@ -1,0 +1,27 @@
+{
+  "name": "customer-fields-action",
+  "welcome": "Welcome to the {{target}} extension!",
+  "field": {
+    "documentType": "Document Type",
+    "documentNumber": "Document Number"
+  },
+  "documentTypes": {
+    "0": "0 – Non-domiciled tax document",
+    "1": "1 – ID",
+    "4": "4 – Foreigner's card",
+    "6": "6 – RUC",
+    "7": "7 – Passport",
+    "A": "A – Diplomatic card",
+    "B": "B – Foreign country identity document",
+    "C": "C – WITHOUT DOCUMENT",
+    "D": "D – Others",
+    "E": "E – RUC Public Institutions",
+    "F": "F – RUC Natural Persons",
+    "G": "G – Foreign identity card",
+    "H": "H – Single Consular Record"
+  },
+  "errors": {
+    "invalidDocumentType": "Must be a value from catalog 06: 0,1,4,6,7,A,B,C,D,E,F,G,H",
+    "invalidDocumentNumber": "Must be between 1 and 15 characters"
+  }
+}

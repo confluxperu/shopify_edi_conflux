@@ -1,0 +1,23 @@
+{
+  "home": {
+    "titleBar": "API Token de Conflux",
+    "welcome": "¡Bienvenido a Conflux Facturador!",
+    "description": "Revise los detalles de la tienda y proporcione sus credenciales de API para habilitar la facturación electrónica a través de Conflux.",
+    "configuration": "Configuración",
+    "save": "Guardar",
+    "saving": "Guardando..."
+  },
+  "field": {
+    "shop": "Tienda",
+    "apiName": "Nombre de Api",
+    "clientId": "ID de cliente",
+    "secretKey": "Clave secreta",
+    "webhookType": "Tipo de Webhook",
+    "receiptSerie": "Serie boleta",
+    "invoiceSerie": "Serie Factura"
+  },
+  "options": {
+    "ordersCreate": "Orden creada",
+    "ordersPaid": "Orden pagada"
+  }
+}

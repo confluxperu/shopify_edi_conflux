@@ -1,0 +1,8 @@
+{
+  "name": "customer-fields-block",
+  "welcome": "Welcome to the {{target}} extension!",
+  "field": {
+    "documentType": "Tipo de Documento",
+    "documentNumber": "Número de Documento"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "customer-fields-action",
+  "welcome": "Welcome to the {{target}} extension!",
+  "field": {
+    "documentType": "Tipo de Documento",
+    "documentNumber": "Número de Documento"
+  },
+  "documentTypes": {
+    "0": "0 – Doc. Trib. no Domiciliado",
+    "1": "1 – DNI",
+    "4": "4 – Carnet extranjería",
+    "6": "6 – RUC",
+    "7": "7 – Pasaporte",
+    "A": "A – Cédula diplomática",
+    "B": "B – Doc. identidad país extranjero",
+    "C": "C – SIN DOCUMENTO",
+    "D": "D – Otros",
+    "E": "E – RUC Instituciones Públicas",
+    "F": "F – RUC Personas Naturales",
+    "G": "G – Carnet de identidad extranjera",
+    "H": "H – Registro único consular"
+  },
+  "errors": {
+    "invalidDocumentType": "Debe ser un valor del catálogo 06: 0,1,4,6,7,A,B,C,D,E,F,G,H",
+    "invalidDocumentNumber": "Debe tener entre 1 y 15 caracteres"
+  }
+}
